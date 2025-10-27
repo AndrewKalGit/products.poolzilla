@@ -1,0 +1,68 @@
+[
+  {
+    "id": "easten-pro-18",
+    "title": "Easten Pro 18ft Round Pool Kit",
+    "brand": "Easten",
+    "depth": "48 inches",
+    "diameter": "18 feet",
+    "capacity": "5,000 gallons",
+    "saltFriendly": true,
+    "priceRange": "$1,200 - $1,500",
+    "price": 1350,
+    "image": "/placeholder.svg?height=300&width=300",
+    "shopifyUrl": "https://poolzilla.com/products/easten-pro-18",
+    "features": [
+      "Steel frame construction",
+      "Sand filter included",
+      "LED lighting compatible",
+      "Easy setup (2-3 hours)",
+      "Durable vinyl liner",
+      "Skimmer and ladder included"
+    ],
+    "bestFor": "Small to medium yards, families new to pools"
+  },
+  {
+    "id": "atlantis-deluxe-24",
+    "title": "Atlantis Deluxe 24ft Oval Pool Kit",
+    "brand": "Atlantis",
+    "depth": "52 inches",
+    "diameter": "24 feet",
+    "capacity": "8,500 gallons",
+    "saltFriendly": true,
+    "priceRange": "$2,000 - $2,500",
+    "price": 2238,
+    "image": "/placeholder.svg?height=300&width=300",
+    "shopifyUrl": "https://poolzilla.com/products/atlantis-deluxe-24",
+    "features": [
+      "Oval steel frame",
+      "Premium sand filter system",
+      "Salt chlorinator compatible",
+      "LED lighting package",
+      "Reinforced vinyl liner",
+      "Complete accessory kit"
+    ],
+    "bestFor": "Medium to large yards, experienced pool owners"
+  },
+  {
+    "id": "sun-valley-20",
+    "title": "Sun Valley 20ft Round Pool Kit",
+    "brand": "Sun Valley",
+    "depth": "48 inches",
+    "diameter": "20 feet",
+    "capacity": "6,000 gallons",
+    "saltFriendly": false,
+    "priceRange": "$1,400 - $1,800",
+    "price": 1600,
+    "image": "/placeholder.svg?height=300&width=300",
+    "shopifyUrl": "https://poolzilla.com/products/sun-valley-20",
+    "features": [
+      "Heavy-duty steel frame",
+      "Cartridge filter system",
+      "Chlorine-based maintenance",
+      "Ladder and skimmer",
+      "UV-resistant liner",
+      "Pump and hose included"
+    ],
+    "bestFor": "Budget-conscious buyers, traditional chlorine maintenance"
+  }
+]
